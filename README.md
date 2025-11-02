@@ -1,0 +1,2 @@
+I’m Azizbek Makhmudov — a cybersecurity enthusiast with a background in software development.
+I’m currently focusing on penetration testing, network security, and ethical hacking using platforms like TryHackMe and HackTheBox
